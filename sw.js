@@ -8,7 +8,7 @@
  *
  * The app always opens from the saved copy, so it works with no internet.
  */
-const VERSION = 'bandsb-v2';
+const VERSION = 'bandsb-v3';
 const PREFIX = 'bandsb-';   // only caches starting with this are ever deleted: other apps share this storage
 const LIB = 'djnc-lib';         // fonts and libraries from other sites, kept between versions
 const KEEP = [];
